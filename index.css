@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Instrument Serif', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --bg-obsidian: #0a0908;
+    --bg-surface: #141210;
+    --bg-surface-elevated: #191614;
+    --terracotta: #e5855c;
+    --terracotta-light: #f2a984;
+    --terracotta-dark: #c96840;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-obsidian);
+    color: #f5f2ed;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0a0908;
+    overflow-x: hidden;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+  letter-spacing: -0.015em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature Terracotta Gradient Icon Tile (like screenshot 1) */
+.terracotta-tile {
+  background: linear-gradient(145deg, #f6bfa0 0%, #e5855c 52%, #c96840 100%);
+  box-shadow:
+    0 6px 22px -4px rgba(229, 133, 92, 0.45),
+    inset 0 1px 1px rgba(255, 255, 255, 0.35);
+}
+
+/* Floating Button with subtle terracotta halo on click & active */
+.btn-floating {
+  position: relative;
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease,
+    background-color 220ms ease;
+  box-shadow:
+    0 10px 26px -8px rgba(0, 0, 0, 0.72),
+    0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.btn-floating:hover {
+  transform: translateY(-2px);
+  border-color: rgba(229, 133, 92, 0.36);
+  box-shadow:
+    0 14px 30px -8px rgba(0, 0, 0, 0.8),
+    0 0 16px -2px rgba(229, 133, 92, 0.22);
+}
+
+.btn-floating:active,
+.btn-floating.is-halo-active {
+  transform: translateY(-1px) scale(0.99);
+  border-color: rgba(229, 133, 92, 0.72) !important;
+  box-shadow:
+    0 0 0 1px rgba(229, 133, 92, 0.42),
+    0 0 26px 2px rgba(229, 133, 92, 0.34),
+    0 10px 24px -6px rgba(0, 0, 0, 0.75) !important;
+}
+
+/* Card with subtle terracotta edge halo when clicked/selected */
+.card-terracotta {
+  position: relative;
+  background: linear-gradient(180deg, rgba(25, 22, 19, 0.94) 0%, rgba(17, 15, 13, 0.96) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition:
+    transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 240ms ease,
+    box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    background 240ms ease;
+}
+
+.card-terracotta:hover {
+  border-color: rgba(229, 133, 92, 0.3);
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.8), 0 0 18px -6px rgba(229, 133, 92, 0.16);
+}
+
+.card-terracotta:active,
+.card-terracotta.is-halo-active {
+  border-color: rgba(229, 133, 92, 0.62) !important;
+  box-shadow:
+    inset 0 0 24px -10px rgba(229, 133, 92, 0.2),
+    0 0 0 1px rgba(229, 133, 92, 0.3),
+    0 0 30px -2px rgba(229, 133, 92, 0.28),
+    0 16px 36px -12px rgba(0, 0, 0, 0.85) !important;
+}
+
+/* Brief click pulse animation */
+@keyframes terracottaHaloPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(229, 133, 92, 0.52), 0 0 18px rgba(229, 133, 92, 0.35);
+  }
+  100% {
+    box-shadow: 0 0 0 10px rgba(229, 133, 92, 0), 0 0 28px rgba(229, 133, 92, 0.16);
+  }
+}
+
+.halo-pulse-once {
+  animation: terracottaHaloPulse 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Subtle ambient background glow */
+.ambient-terracotta-glow {
+  background: radial-gradient(
+    ellipse 60% 45% at 50% 0%,
+    rgba(229, 133, 92, 0.13) 0%,
+    rgba(229, 133, 92, 0.04) 45%,
+    transparent 75%
+  );
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0b0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2622;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e5855c;
+}
