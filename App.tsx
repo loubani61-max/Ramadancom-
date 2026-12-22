@@ -7,7 +7,7 @@ import {
   Sparkles,
   Sun,
 } from 'lucide-react';
-import ... from "./cities"
+import { CITIES } from "./cities"
 import {
   buildRamadan2027Schedule,
   CalcMethodId,
