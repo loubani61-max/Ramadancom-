@@ -5,11 +5,11 @@ import {
   CityInfo,
   CountryCode,
   normalizeSearchText,
-import { CITIES } from "./cities"
+} from './cities';
 import {
   CALC_METHODS,
   CalcMethodId,
-} from '../utils/ramadanCalendar';
+} from './ramadanCalendar';
 
 interface CitySearchPanelProps {
   selectedCity: CityInfo;
