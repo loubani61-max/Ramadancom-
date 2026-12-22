@@ -5,7 +5,7 @@ import {
   CityInfo,
   CountryCode,
   normalizeSearchText,
-} from '../data/cities';
+import { CITIES } from "./cities"
 import {
   CALC_METHODS,
   CalcMethodId,
