@@ -14,13 +14,13 @@ import {
   getCountdownToRamadan,
   getTodayHijriFormatted,
   HIJRI_YEAR_RAMADAN_2027,
-} from './utils/ramadanCalendar';
-import { RisingParticles } from './components/RisingParticles';
-import { RamadanLogo } from './components/RamadanLogo';
-import { CitySearchPanel } from './components/CitySearchPanel';
-import { DaySpotlightCard } from './components/DaySpotlightCard';
-import { RamadanMonthGrid } from './components/RamadanMonthGrid';
-import { HijriYearCalendar } from './components/HijriYearCalendar';
+  } from './ramadanCalendar';
+import { RisingParticles } from './RisingParticles';
+import { RamadanLogo } from './RamadanLogo';
+import { CitySearchPanel } from './CitySearchPanel';
+import { DaySpotlightCard } from './DaySpotlightCard';
+import { RamadanMonthGrid } from './RamadanMonthGrid';
+import { HijriYearCalendar } from './HijriYearCalendar';
 
 type ActiveSection = 'ramadan' | 'hijri';
 
